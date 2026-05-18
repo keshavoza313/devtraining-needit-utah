@@ -1,0 +1,805 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=85536000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Email to check inactive users</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>email_to_check_inactive_users</internal_name>
+        <label_cache>[{"name":"ef10c582-7df4-46a6-b008-2fd57003c74e.Records","label":"1 - Look Up Records➛User Records","reference":"sys_user","reference_display":"User","type":"records","base_type":"records","usedInstances":{"1deb08d7-8b76-4d64-90ed-37903f9cd634":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Table","label":"1 - Look Up Record➛User Table","reference":"sys_user","reference_display":"User","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Record","label":"1 - Look Up Record➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"1deb08d7-8b76-4d64-90ed-37903f9cd634":["condition"],"75035856-de7b-44b4-a295-600e3fbc8fc2":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>682b708a3b704710ff3770e0c5e45a32</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Email to check inactive users</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>702b708a3b704710ff3770e0c5e45a8d</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 06:16:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2d2d33e93b388310ff3770e0c5e45a67</sys_id>
+        <sys_mod_count>36</sys_mod_count>
+        <sys_name>Email to check inactive users</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name>sys_hub_flow_2d2d33e93b388310ff3770e0c5e45a67</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:25:22</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>4ec8c9863bf04710ff3770e0c5e45a69</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week>1</day_of_week>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-05-13 05:25:37</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>702b708a3b704710ff3770e0c5e45a8d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:37</sys_updated_on>
+        <time>1970-01-01 17:00:00</time>
+        <timer_type>3</timer_type>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:702b708a3b704710ff3770e0c5e45a8d^sys_idNOT INf02b708a3b704710ff3770e0c5e45a8e"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <can_iterate>false</can_iterate>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:702b708a3b704710ff3770e0c5e45a8d</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-05-13 05:25:37</run_start>
+        <run_time>1970-01-01 17:00:00</run_time>
+        <run_type>weekly</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('702b708a3b704710ff3770e0c5e45a8d');]]></script>
+        <source_filter/>
+        <source_table/>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:37</sys_created_on>
+        <sys_id>f02b708a3b704710ff3770e0c5e45a8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:37</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">702b708a3b704710ff3770e0c5e45a8d</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT IN212df7e93bb88310ff3770e0c5e45ab2"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2d2d33e93b388310ff3770e0c5e45a67</id>
+        <name>Email to check inactive users</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 06:16:18</sys_created_on>
+        <sys_id>212df7e93bb88310ff3770e0c5e45ab2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 06:16:18</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=212df7e93bb88310ff3770e0c5e45ab2"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT IN9f65348e3b304710ff3770e0c5e45a88"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:00:40</sys_created_on>
+        <sys_id>9f65348e3b304710ff3770e0c5e45a88</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:30:50</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1S0WrbMBT9laBnz8hJ1qZ+G5TAHrrCGrqHUsy1dJ2IyZIny0m9kn/fle242ZIVCn1s8EN0rnTuOYfz8Mw05KhZyq6hndhi8gPxJ4uYMh6dAb1qK6ShhDazRbbrhyUYCd66lqXeNRixwtlyhWWlwdPtAnRNoHUSHUsTHrEt6Abv2vqrJC4iMFCesnaXCE3ov1Q1kbX3A3RjaWFLuNgoLR0alj48RqwCR0Q+bHn+Z6TCJnGx+AwJn4vZlH6cTxfzJL+Y5clUzgDljAjPuz+rz5+L4sgkPnk0EuUYwElMDkHeGt2ONzYUc59ICU+1+k38cx7uFUhOBPaz8ZgNsfSw2Fgl8Lbyypoe8ZDr4Y2wuinNt95HCBQLaLQ/BEpIUxMfVkFyEDEoKu42dvf9sHCpTGdvGGorQI8n8N6pvPFYh/hRY0lEWQlVpcw6q5zdqu4xaSnjtaZDXGi7o6W1WpsYRBAeU0IQLwm/7uB7cCq4uCEaerzv3Ge/mrC39zEoznrT+7ErS4V6qFctnKr8F1qwPdRxH700faUolZOKdwoz38/e2PD/V3zgG7t9dck/8YS+Cb9KOafvza2Gy/krrU4WR60enP6txZ/xe+zkfXrcUX0U+f2L/PgHcL7TirQFAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT INddbbf0ca3b704710ff3770e0c5e45ae7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>97550153-dd02-4c5a-8185-eff7835ff343</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:28:06</sys_created_on>
+        <sys_id>ddbbf0ca3b704710ff3770e0c5e45ae7</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:04:08</sys_updated_on>
+        <ui_id>ef10c582-7df4-46a6-b008-2fd57003c74e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXUU/bMBD+K1WeNimqElIK9G0CIU0aVALGS4csJ3FSb46d2U5LQfz3neMkDW2AUroNHnPnu/vu83dXd3Lv0NgZOYfJwPOwv3944HlB4HnDYRBhPwyDYRR64SB0XIfjjMBJjUNG4HOGWWG+1UKhQhEJppiqnOHFdeX5bq3RlLJYEu6MJjeuk2MJeTR4RvcrLr3ICWI4JAyCr0yZ3rmp6W4M8VHwOmRToP5E3KYWMjZYPNcht5rwmECpBDNFXCfDPMZayEVjkQTHY86WhinlGjI65vCtoneQ/tAz5xICbUXE+ppPVDFkzdFU0IiMc00FtxYL1DoFKzJ+bhsw3JIEF0zX3IIFSEcxyQ1mA6JClFxOxfyiLnhKedle5WQiwqz5wlpLGhaaKHMXhJEMEqEM5znlKcqlmNEyGLBk/ZTBRz9hYg5FFU15H0cGeB8owv1TsJ+U5mssqeniDNKU159QBreNLOlKFLJkZYYiVqjSITFXNpfzUHKFfhcGpe266g9ZiuCAiiTN9RcImJGqlQd3IxXve0tJRILH1NRULSkzrDRiIqUcaZqRHwVkiX7iGbY1R6nqhwS8HPgZJ9/g9JF3ghfq0+d18b8p13Yjc9zuaVM+OoO7SKqG55GtGh5/Z8MDcP/T+GhZvL/peWkebMMvDEV08KwI9pf3rYTUyDLXmop1bW+t0FNKWPxoqW8Arg4eG7H1wsVTeCuBJqbGynbf+/Db/V3KEwDFyPJNOaO8/HEFoLvRrff88jpa0UF5/a1nibHBsl1XL+5p0bvbfsuW91rrdwOQdeAlIOpdWZQdwOv9WqevpBvsTLrB3uukC8KZ3DfoG9Y6CK7fUObq6vN35jxePQ/qagX4DzeN9I+3q+m/tuaeqbkym8GrhrOtLOs5eUJgO36hPTFs7t+c7imEVvWQHVY0p3FK9LJ6fSoWeo7Zry5/pa5mhsr23vzaGzw7e0N/OWcwA0gSBVfVfu758NhYXw++a83bbYevXJO0JG9TiHXkGb7tXTQYO4FXK4I2NSpND3b4/voXP2818Z3TU/P/If7ebCvhmz9681GneA8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ddbbf0ca3b704710ff3770e0c5e45ae7"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT IN085885463bf04710ff3770e0c5e45a1d,085885463bf04710ff3770e0c5e45a1f,52fe73ed3bb88310ff3770e0c5e45ae4,a1c8098e3b704710ff3770e0c5e45ad5,dafe73ed3bb88310ff3770e0c5e45ae1,fbf0610a3bb44710ff3770e0c5e45a15"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">005885463bf04710ff3770e0c5e45a1d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>97550153-dd02-4c5a-8185-eff7835ff343</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 06:23:11</sys_created_on>
+        <sys_id>085885463bf04710ff3770e0c5e45a1d</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 08:11:01</sys_updated_on>
+        <ui_id>6cd466e9-62ed-47c3-bea9-abadc494ab68</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UXWvbMBSG/0rxtWNkO07S3JWWwmBbYS292Yo51kciJkueJCfNQv77jvyRhjVlo+xyd9F7pHPe9/gh+8i0vmm9ezBXzsmVjpZfn+JI6qDh732koebRMqJGM+ml0WUnxNEGVBsKN+DhQphWMxSZdI2C3eO5Gl1LxSwfJjRgsY/nNlrufyv5XcNLBRVX2OLeW6lX+FwyPAkCIr2kKc2zWZ4Rki2maTXLqzRjOXDI8d748Ho0fPGxU+I3k4R5qLtxkrEs2EpJHPFnzzXjOFqAcjyOatAMvLG7o2I5sDutXoS11B7bReHys5M/sXdWFOGi4JiR8r54PJbD0nqZro2k/K4JBnvFQ6WGN9Sottaf+xxh3VxAq/y4blRah/14E0wHF4Mlcb822y/jwFupu4BDURkK6ngCj2uoWs9d+DBc8RoblTU0DS6nbKzZyO4xeqmTlcJDIpTZ4tBATwI0GE9wR5Dcon7TyY9gZUjxCdvg495mBU7SsiMN23mLEQ7dWsofbTDUBxyilP028IKjVjb+Cuds+OD6EL/G9ITQ/Z6LlNBikU3mTEwn0xnMJhUhi0kmWDEnJKfzKU+ukVN/OHxrUeDkNczvbfMvuL+EQhQpKc5zP52d4/4M8W/Dnv0B9vB5/pJ1Qsh/2E9hl67soR2ydcPfzfpTALuf4HpuGKfSoZGHoH0Y/7lDYYcASHoqbY39HiK8aIdfMS92hwMGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">005885463bf04710ff3770e0c5e45a1f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <flow_variables_assigned>inactiveuserlist</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>6cd466e9-62ed-47c3-bea9-abadc494ab68</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 06:23:11</sys_created_on>
+        <sys_id>085885463bf04710ff3770e0c5e45a1f</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 08:11:01</sys_updated_on>
+        <ui_id>d0ef566e-66e0-4304-9711-f94c62bc4fa4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS2vjMBD+LzonxnHsxs2tsBQKfcA27WUpRpbHybCy5Epy0qzxf9+RH2kJFHrsobfomxl/D41Iy3Tj6sbZjb6yFreKrf+8zBgqj9HvlmHB1mwBkMRJGC3zMoxXi7Asl6tVCKFIIE74RcxmTPEKqBMVFw730FgwEq2jyp7LxpfatpT6kO25QZ5LCM5bu46aC7S15MfncYYQsUNZGBiV1dwQkQPD1u1ZyR1ryCTPQdLgozOotjT+Vf3T4KTqiVTdDgY+t+YpqWInMm0Kr2wxY/DmQBVA5CWXFmas4qrgTpvjCTHAiwcl34EdKjd4rvibxX/06TQMQ99ZAtkUYyKnYzamNQWlUcBD7VCrAXE+57GoZVOp+8GJzxlK3kj3IWeylRVQe9VexqipfNzpw++J8BpVb3AsSi24PJ24oxjyxoH1d9Pg5iycAbk9vyCQUBFjVvG6JiSrjd5jz0Kiq2Ar6RD0m1OA39DA34JWAaXJg2vCf/Xw87hWd/QZGvZ0TwpfG7jxC5BAGEOUxvMVJNE8zi8u55cRX85FGseQ5mkiyoh1fbTZa+NNDSGNcWRDotRghcHaXfWLMDrvXvyOD+zf4c18aebnVf28qm//qgoQaEnVxku4mf6TfOFI24PiI3TQ5q/38451/wFXZn9A3QYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5afe73ed3bb88310ff3770e0c5e45ae3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 06:24:17</sys_created_on>
+        <sys_id>52fe73ed3bb88310ff3770e0c5e45ae4</sys_id>
+        <sys_mod_count>72</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 08:11:01</sys_updated_on>
+        <ui_id>b632ab23-d127-4889-9eab-10aae4ec557b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YS0/jSBD+KyuLI3idd8gNwUZitRBpk+GyQVanu5z0bMftsdsBBvHft/phx3bCzMBkuGykyLKryvX8qqqdZ0/mKslVNpMXWcaXsTf65/7U47Gm4f2zF5M1eCMvDDNFVJ6FoXfqbYjINfF57m0gzbiM595o7rX8YO6dzj0q14mAx8niM1A1pStYE+Sj8FjIhyvQZiAdja8uLmfXk9vp7GL2aWoFqGRgVF3HCpaQOnUM/JOIg2BhRCiozApPuTZzQ5KxJprXnufzuZfz2VMCf5EFCP040pdC31xrxEsKhIUyFk+lREREBiV/xWNVskqq1VzSeUMpg4jkQoUmPbtvi5pHlzrUgkWowiSGkKYyDW1FSkGV5lvBNYkZUTJ9zW+ZMuuQ4bUq7z2GAuKlWpXMbqCvL/jDHK8hy8jS5n6qUh4vTeod+Wez7zQeNPlZXeebcn/jov3F6W9/O/1BWQBdgW/0hn+iMPIfyv6b0nBhwv5tahr78MnI+aeYf8nhmm2DJixaDBb07Jz1B2fd8yE7Gw5ZcDZkfdphvWE3AtYoeB1JdqaUIlSGJjV6SJUyjcFSyIKANcQqXJMkQeSESSo3vFouHFv+UiDJj7AWITPF8G06fIyU+Nsa3ZGUk4WpQPKesRLnQuxDtazH94Z27vcagMoAXRT8K9H+j2W6JhYnf04nt7tjujZ/8e6Eboob89ZnsiG+IPHSr4yHk43hOYPbGfKO919ecK8wniWCPN0d14u+HNfLcb0c18txvRzXy4HWC11xwVKIzXcNZ7hhkOi+b7RrlS+bujR+EWU05YnSkN4g36S9IKIf6OCORufvzyhFkYSkqE5BioR6AGZmmv5ElGhuBdBozK0ktLmn45Cvew1nc9W577jT9D7nV3Zfa7OogZcWTdOIHUeKBBWcS5vzegVUU5kBqTdqnXrwqCBmwErfyhFRUnSHTLBBSoJuCWsVQZ3xr6i7G2i5CDAQ6iIvH0N3BCmqJTmFSaLzZylKd6VjSpGv41vrvD682Nl4t82no1zVTzXIyDM0BIkORnvnXI2mK/nwd+HJmMcmbscUkhJRPhGFKF/kCjJbGPQ//JJrAWvXqQ6t2xqc30GL7ZoPBEtWGKxhpXSjCZWbspl2uks1FDq8tA+Il+B/h5j7RmHsFC8KE0SDNumRdm/R6rSDVrDot4DgTWcwbNFB97xSuD80kNwZYFu92r9JroCyMFE0vM76gUo4/LgSHrZSrk2r6ak3blmY6lkF6fVTCvJfO5+Yyfvek4n3A7Nn36TQE8k5CrFWxyprsrX7JWjmT3OkvLYam9id4cu/j7XZAr+MDYLWcEBppw8av71er7MYdAPCugFjjFbwu3Vvx1+H24WUAkj8a4D7MbsqcsnZP34K7odvrb3IuddAsRjMbLEZUK7/JJhp2nXxz7VmPGHNOK2SHmT6rwb5lvbyH/F1itMDFwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3ff0610a3bb44710ff3770e0c5e45a13</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>6cd466e9-62ed-47c3-bea9-abadc494ab68</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 06:25:12</sys_created_on>
+        <sys_id>a1c8098e3b704710ff3770e0c5e45ad5</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 08:11:01</sys_updated_on>
+        <ui_id>944c847b-b8b1-4c66-bfac-4853494243f9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TTW/bMAz9LzonhuykzsetwFCgh61AV/QyFAYt0YkwWdIkOaln+L+Pip106GnYyeIj+fieKA/MdtF1MbzY+xDUwbD9j7cFUyZhdB6YkmzP8p1sdjnfiVVRrgrOi+06r8tVnRdyBShLtmAGWqRKFbENFJ5AdykeBmxyLu62xXIjm/VyXUK5rDnfLotG3m04X4nNGrNnFNbLMI7UKlVwGvrX/2cQR6Wlx9mMA0/aInq2Hz6lYu+w0lCjpkEzA/X/q+dr5+Ns+tMdJHYK/Y2XPklFwRcM3yMaiTSoAR1wwVowEqL1PdtH3xHgEeST0f2t4qhMJDqWat+D+k3cOeepsEFyJHBK3sJqvsgJFkerBD65qKyZkAi1nnuE1V1rvk3y0wqwgU7H6woI6QLxoUuak4pZUvP9aM/P14EPylz8zUltBehbBDF6VXcRQ1oDamyJqGrBOWUOlfP2pC7NpKXNDpqCrNH2TEPTs8xAJOEZXRFkD4R/ucCv4FVy8ZVoqHm8uK9+dWnu5GNWXE2mqSAIr1y8J7oTzuLGt/ReJ6YwPQyJQgUa+JKwx+vfkBI9LVmJv6Gz9T+T1A9s/AM/RPprVwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1afe73ed3bb88310ff3770e0c5e45ae0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 06:24:16</sys_created_on>
+        <sys_id>dafe73ed3bb88310ff3770e0c5e45ae1</sys_id>
+        <sys_mod_count>40</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 08:11:01</sys_updated_on>
+        <ui_id>97550153-dd02-4c5a-8185-eff7835ff343</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f3f0610a3bb44710ff3770e0c5e45a15</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</flow>
+        <flow_variables_assigned>inactiveuserlist</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>944c847b-b8b1-4c66-bfac-4853494243f9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 08:11:01</sys_created_on>
+        <sys_id>fbf0610a3bb44710ff3770e0c5e45a15</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 08:11:01</sys_updated_on>
+        <ui_id>4158eb81-4d65-49f6-8101-ba9b5a57f00e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71QMQ7CMAz8SuWVigd068jCVLHQCoUkBYuQVHHSqorydxIoAjHBwmbd+c53DmC8G7yjxtREeNJQ7bsSUGcszQFQQAVQgmZXmSbUjDscpSdpFZJLzMiUz1QIvTLTYWQW2VHJ9edqjK1eFS1sk1NVJKFAGhSbd4s+IfyMSli5pCBucXD13QSqnimSscv3Hgf+ne9n/VdthORIaHSTPTfPv2diTpWQv0OTsZec4YXFG4Y0xo3BAQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT IN2d5634023b704710ff3770e0c5e45a29,6d5634023b704710ff3770e0c5e45a2a"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2d2d33e93b388310ff3770e0c5e45a67</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Record}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:04:38</sys_created_on>
+        <sys_id>2d5634023b704710ff3770e0c5e45a29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:04:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c593baa7-20a6-473f-bf59-c1b659de0e16</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2d2d33e93b388310ff3770e0c5e45a67</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Record}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:04:38</sys_created_on>
+        <sys_id>6d5634023b704710ff3770e0c5e45a2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:04:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>07162177-ea67-4f35-b699-fcb9a3cbb12f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT IN1ee545023bf04710ff3770e0c5e45a64"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=5e04e284-7e52-4b69-92a3-c844e8b85cf2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>inactiveuserlist</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>inactiveUserList</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</model>
+        <model_id>2d2d33e93b388310ff3770e0c5e45a67</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_2d2d33e93b388310ff3770e0c5e45a67</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 06:12:41</sys_created_on>
+        <sys_id>1ee545023bf04710ff3770e0c5e45a64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:12:41</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2d2d33e93b388310ff3770e0c5e45a67"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Email to check inactive users</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>email_to_check_inactive_users</internal_name>
+        <label_cache>[{"name":"ef10c582-7df4-46a6-b008-2fd57003c74e.Records","label":"1 - Look Up Records➛User Records","reference":"sys_user","reference_display":"User","type":"records","base_type":"records","usedInstances":{"1deb08d7-8b76-4d64-90ed-37903f9cd634":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Table","label":"1 - Look Up Record➛User Table","reference":"sys_user","reference_display":"User","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Record","label":"1 - Look Up Record➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"1deb08d7-8b76-4d64-90ed-37903f9cd634":["condition"],"75035856-de7b-44b4-a295-600e3fbc8fc2":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Email to check inactive users</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Email to check inactive users">2d2d33e93b388310ff3770e0c5e45a67</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>682b708a3b704710ff3770e0c5e45a32</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_variable_value action="delete_multiple" query="document_key=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=682b708a3b704710ff3770e0c5e45a32^sys_idNOT INa42b708a3b704710ff3770e0c5e45a33"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>682b708a3b704710ff3770e0c5e45a32</id>
+        <name>Email to check inactive users</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>a42b708a3b704710ff3770e0c5e45a33</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:36</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a42b708a3b704710ff3770e0c5e45a33"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=682b708a3b704710ff3770e0c5e45a32^sys_idNOT IN242b708a3b704710ff3770e0c5e45a4c"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>242b708a3b704710ff3770e0c5e45a4c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1S0WrbMBT9laBnz8hJ1qZ+G5TAHrrCGrqHUsy1dJ2IyZIny0m9kn/fle242ZIVCn1s8EN0rnTuOYfz8Mw05KhZyq6hndhi8gPxJ4uYMh6dAb1qK6ShhDazRbbrhyUYCd66lqXeNRixwtlyhWWlwdPtAnRNoHUSHUsTHrEt6Abv2vqrJC4iMFCesnaXCE3ov1Q1kbX3A3RjaWFLuNgoLR0alj48RqwCR0Q+bHn+Z6TCJnGx+AwJn4vZlH6cTxfzJL+Y5clUzgDljAjPuz+rz5+L4sgkPnk0EuUYwElMDkHeGt2ONzYUc59ICU+1+k38cx7uFUhOBPaz8ZgNsfSw2Fgl8Lbyypoe8ZDr4Y2wuinNt95HCBQLaLQ/BEpIUxMfVkFyEDEoKu42dvf9sHCpTGdvGGorQI8n8N6pvPFYh/hRY0lEWQlVpcw6q5zdqu4xaSnjtaZDXGi7o6W1WpsYRBAeU0IQLwm/7uB7cCq4uCEaerzv3Ge/mrC39zEoznrT+7ErS4V6qFctnKr8F1qwPdRxH700faUolZOKdwoz38/e2PD/V3zgG7t9dck/8YS+Cb9KOafvza2Gy/krrU4WR60enP6txZ/xe+zkfXrcUX0U+f2L/PgHcL7TirQFAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=682b708a3b704710ff3770e0c5e45a32^sys_idNOT IN682b708a3b704710ff3770e0c5e45a4a,7c7305ca3bb04710ff3770e0c5e45add,a42b708a3b704710ff3770e0c5e45a49"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>d9ece190-c73c-4cac-a537-5e8306c8558a</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>682b708a3b704710ff3770e0c5e45a4a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:36</sys_updated_on>
+        <ui_id>79848511-b377-4bd4-935f-4542e67a1748</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX4XQtevK5zhX28YItkCaAk3QvWgKg6IoixtK1JJUXLXou3coUScrdazGi02wubOGp3+G/6exPn93mO+cOlP/xJ17wRQv3Ml44ron4+XSmywD92SxdEfEdwZOjCMKMyUlQprnO8xTE4CfPlMJx9mnOkJCxn1JY+f085eBk2AJizWVzun3naFDT+fYoxymXmO5oRp9LFXsqtJZYp59QdKIxnrNyuCF3WBlR9C7FYzAIqPKHTj0q6axT0FOgLmiAyfCsY+1kFkVkRT7H2JeB0IWa9jyjVKCMKypQjqkiEaYcbRlOkQYFcKGjtnvq2LfQNxkbLYKKNSAGK0sJswHRU4jvLYlheF39XCwwhpfaZkSncqq0oIRqopq+jTAKddnzVgx4UOimYiLJRp7vFwteBrFl0URnWqDxk2mCsTQxNTGJAuHQ+LBVSi2H0ux5yzOq2irwgXBvHoKriiWJDxnlJurjtPIg7kDB2stmZdqIxNMwWFWfc46l2rOgpmU0/wqI5wkLN6sEynuWH4gyI+GGw4Pw4CLLaxXbBMPMTG5DuH28PAc4qs8/AlLZhJ/D9vA4h8DR2XqjGOl6vSh/ut/UqO+KEZbjlm9zg1nFhPJEv0GjrqjNtkfA0vTaLnPz/609m1jz6MSdYCCmijjhvsVWZo6sYvmWnRZDFiWRj1ZKhxlUboGfnSBeEEO0lZehc+J28bnF9g8DVwqCA7mpc3Fv+N9MIlaFwa2ueWH/wYTD5HgzueeN/dmi0ntwyUJ/IUXzPGCTGrfbeH9KSMsb9f5+7OBw6jLg30z9GPiAC0lE/DO5alP0V+lqH06LSSeEPASi3cJAaWvz/PqVoSMH9VtCmsiLRBcJs+gx1SSTLDuQDrEGjGFFNzWEF0LxGxWjRUDlIkURanSME3DSAu+VtuaPl3urB1sdHWvV54FmMcHcLa/EeDa2Dhca9HATuEoymK8kZjTPzbGUUPIrMviL+f1o/MAoVXHEl3VFkIFdxRvdhi8KoOWv8l+/oqG1MGv0YDcp4vCc3G6Ec5ZxHJDFIwe3/z+Xk9Rt2UjQhrmv6UqxHfiG17Wlh6A0zN8Oyy9DmWRm0zdT0X/DfrhckBqJS5nZ908++Ay/b129cLLs+NltPc7nM5bPvJawBzjm+Xh00tLv93xtNfb1LMXU/9PTD3bbyvSMpJKvb8p0Q1jm7tDsdAoEGnsd23eGe/5t+dhdaXprypt9+ntY/75yx+g/9z7xzc63mulYNx+Ywo/a7j8JnXdCUmQ0fxKsziLCJVCaA8Kc5sP+jfOTTGNXppPSZxrQFBrqYrVr5NiuMuI3f3Q1f0IOiDtqm0USXeqYNkJdcR3yPnz+v1Fzc3ikU1jPptN5i/kPLprJFt/7EuRJDa3I3eOLz8BLcQH2BYZAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=682b708a3b704710ff3770e0c5e45a4a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>97550153-dd02-4c5a-8185-eff7835ff343</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 06:01:56</sys_created_on>
+        <sys_id>7c7305ca3bb04710ff3770e0c5e45add</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <ui_id>ef10c582-7df4-46a6-b008-2fd57003c74e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXUW/aMBD+KyhPmxShpFDa8jYVVZrUFqnt9tJVlhM74M3Yme1AKep/3zl2QgRpBxqVWu0FyXfn83d33+eY+1XASDAMTrN+FOH4+PQkinq9KBoMeimOk6Q3SJMo6SdBGAg8oxBpcMIpLOeYF3atlxoVmiowEaZzjpffveebs6ZTxomiIhjeP4RBjhXkMeAZrjZcuwLhOKEcQu88kg1gZpnXS1T6nO2yua1z7RxSEQslCgP6aKggFDBkmGsaBjMsCDZSLWuLopiMBV8bpkwYyBjY4EfNnuDc08jGZRSqSqnz1UvkG+TM2QgbfGtUkZpC+dB0KllKtesHoRkuuDlv2lzAODdMCrfFle12S17MxLVrR1AnqOYBFhgUIjS3hVrkvozsdioXNxXKCybKnngnlynm9Qobo1hSGItnFVBOZ5AIzXCeMzFBuZJzVm4GLLPuhMOim3G5gEM1m4guTi3wLvQVdy/APirN37FitoorSFNSJmMcGILcCLUsVNnKOUp5oUuHwkK7XMFzaCl4zrHW68qh5eh3YXG7PviKkWua3ZIqlpsvkGJOfXHP4U5aOI7WlEulIMyi0A1BABKDuJww8aOABGn5S37iOXaHDie6m1BwC2jZOLuE8LNohJf60+dtDf1bskNKr6y7kt55s/C2ZngRbtku2xJ4EcYHEyHU8ZFkCIe/PxXuryvXgr+IKz15lWTHaz5pqQxyvWyoa1sie/N8BwgVz8eWmZ1k+RIqT/OMUU7avjUX1rHxrTn6P78175LkAIggNz0mOBPlwwGAvhX7o9ev2LMNnpX0ajy1rA0u/m0N4I6Rnae9lbADnEoJt3B2587haYFY3fclZTbv+sroBdA7mAB6R4cRwKous25kS8+rt6KdZhX/ZOPxZjxQsLEhfm4T2F5nxvueefS8LeDeXgpuks15Ri9w7sCPyhcUGb7lFTCFrf485PSLFoxMqFmfXkURaRaY/2rze8ahalBleW/wQO2/KttBvJYoKAUpqmF4zRdqDM+j7TskDp15vytkByxVO67wY+emBtOK0F8joHQ6KWfTvEe+1lZP8v4BH4zv9ktaDatVg9XMPsT/usMJ4eEPC+P7d7cQAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7c7305ca3bb04710ff3770e0c5e45add"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1deb08d7-8b76-4d64-90ed-37903f9cd634</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>a42b708a3b704710ff3770e0c5e45a49</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:36</sys_updated_on>
+        <ui_id>75035856-de7b-44b4-a295-600e3fbc8fc2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Z3W7bNhR+FULXtivbsR2nN+sSBC2QtkOTdhdNIVAUZXOhSI2kkrhBgN3vEQbs4fYkO5SoH9uJI6felmK5anV4zuF3Dr/vUHI+33gs8g68vWjfH4fxHp74w8HQ9/cH02k4nMb+/mTq90nkdTyBEwqeihKp7PMl5pk1wH8jplOOF59qC5kzHikqvIPPXzpeihUEG6q8g5uVpba7cxxSDq5nWM2oQR9KFKuozCK1z5EkWUKFCVhpPHEJjtwKenMEKxBkUfkdj14bKiIKcGLMNe14CRYRNlItKouiOHoveG2YM2Eg5SutJWHYUI3MnCKaYMbRFTNzhFEBrOfZfNeafQVww4FNFVPoAbFYmSAsAkRewxy4lsLym3o5PsIGnxqVEZOpqtOSEaqLbkY0xhk3h01b4fA+NUyKIsTgkJfRkmeJeFc00asSNE4y0wCGprY3tljYHAqPT+fy6kMJ9piJvIuuK1wSzKun+JRiRebHjHJ71CJLQvDteNgYxcLMWJhACg5e9T5BDtXuBZ6U0/woE5ymTMyCVMlLlm8I8JPejMNDL+byCuI1m4keJrbWHpwe7h2D/Sg3f8KK2cLfQhoIvu14eqEPOda6Lh/6H/yaWfRFM5bh2OggJ5wNJoql5hVsdUldsbcdp6b+dBOfo72at42cO1VUCwS1oiwb7kbk1LRmO2nGonfFgtNSf0stFYxyUjoD/ZhC4oVykHHwKvns+8vyuUc2T0MulQha62VZF/8M94EkOigI7GrLN3+EJh5Sgj8eh+E4HE2GNQ+nJI4mYTzGEzKseXcF81MlWF0E+fxsyKG/rgc3GbbTRAsspSZg5vIsoujnEtQmnE4koZQwxMSqQgDpi+O8u5VCBt902xTUREYiOEy+gDumgmSN9Q1k5tggppGG0+qhM4mYq6oR0UELmaEk0wbcDKwsiW/p2tp7urpzdHDWozu58l0Ic/cCHG2+CHBNbDwPjGzITuMkWQg8U5jTH2aWUT2obF2L9/ptp84WQKsbS66jdiLUcEZitqLB09Lo9DfcrL/iQlqTX+MC8p+uFL4XplvgnCUsJ0Sh0d2TP9rIKeov0YiQBvkvqJ7jS/kVT2tKd4DpC3zRK7kObVGzhb5bFdsn2E4uLUor5XJ4uF7nNnLZe9x19ayX704v/Y3f4XS8xKNwSTC7+GZ5ePeS0j+ucDrcmtSjZ1L/T0g92kwrskQknYW/UGIaxLZnh04YvCDLOH+5ZgLn+yBosVqn/YP+W74WPYy+FMVphf2uerYRx/j5Bek/18buhYA3UikeLE9UGS0aKjjPfH9IUmQxdw0Ti4RQJaUJoTEX+WJ07p0XbvQ1K9xDVTwXTzrFAhFbT+lvkwUgAFtByjg/95A2C06r9YIoByAhzgR9CetECuCloRHLT7z0zAuF5RyeTZXjLldvbuIoMAoLHUuVHJDRdBhiPOkOfDzu7k2GcTeMR9Mu6Yfj0TSiPu2Pb2/LYjaDh60QwoTQ1Oh6iyDORH7GGjABUMul6zLQ/5fLcGdGtWFRmcqK7ifI/yZqU2YOpesw5/9iOA71UKiN0m2cANy1qYBKyQ1LuzXY/BMvN57JdNXNoSp9+6iLTqS8QB9T9zcCZJcG45l5iT7CAHbWVrC0wcqUnuuZi9gXNrhFMqyUvGrf7XyodwmIw2wbtLTTX3/+cQ/Ohw33VAIzp8ze7Ohjd4E5aqRA9XmvyyiIMcERDdpQ3qqrCfnebEjIhmLtb2mMgj+yY7joZJniPYxZVLmiMg9KGbmA+sGI1tkBjd+Cb8WE6xbju8uA1XdE3D0chcxHozvu335vfRBF47c7rHVDWjytvwi5K2P1SkAvdn0p7GZOP5kx+DyYngfT82Da5WDa7ourxWty9TNE8ZK89tbsvrXmJuErX1qvz96e1N9Zk2/8EWI8Gg3Hz19a3/wrRHoVDSIl09TVtuNfIr78DXkvTCtmIwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a42b708a3b704710ff3770e0c5e45a49"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=682b708a3b704710ff3770e0c5e45a32^sys_idNOT IN602b708a3b704710ff3770e0c5e45a3f,642b708a3b704710ff3770e0c5e45a44,ec2b708a3b704710ff3770e0c5e45a40,ec2b708a3b704710ff3770e0c5e45a42"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1afe73ed3bb88310ff3770e0c5e45ae0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>602b708a3b704710ff3770e0c5e45a3f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <ui_id>97550153-dd02-4c5a-8185-eff7835ff343</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5afe73ed3bb88310ff3770e0c5e45ae3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>642b708a3b704710ff3770e0c5e45a44</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <ui_id>b632ab23-d127-4889-9eab-10aae4ec557b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Z30/jOBD+V04Rj6WXQktL3xBcJU4Lla7dfbmiyLWd4l3XzsZOgUX932/8I27SltXCFh0PkVCUzNjOzDfffI7pcyQLnRVaTeWFUmwhouG/d62ICWOD++dIoCWNhlGSKI10oZIkakUrxAtjfJ5FK5orJsUsGs6iTjueRa1ZhOUy4/RxPP9KsZ7ge7pE4IfBIy4frqh5Dc2Ho6uLy+n1+HYyvZh+nrgBWBJql7oWmi5o7pcjtH2UMspJkiJMtXKDJ8y85gZlI2O0055ns1lUsOlTRj+hOeXmcWgu5XozsyJccopIIgV/CiNSxBUN/nsmdHAFq1s52NnWooSmqOA6sfDszua1iC5NqqULYQ0gJjTPZZ64ioSBOi82A5dIEKRl/lLcMicuIOvrVOY9JpyKhb4Pzm5srmv4A4yXVCm0cNhPdM7EwkLvzb+Lvl/xoOCr+pqvwv7GZ/vO8J/8HP44FMBU4Ce90T7SkPkvof8qGC5s2n9MbGMfHoyCfRbse0GvySZpRNJ5f46Pz8lZ/7h7PiDHgwGJjwfkDJ+S3qCbUrJV8DqTnKaEIVgmFhojUmHMlrCUYymnSyp0skRZBsxJslyuWLVcIFvtBQdTO4VaJMQWo+3gaEOmqL2p0ReUMzS3FcjeIiui4Hwfq2U9v1e081lvi1CKQoic/UAm/pHMl8jx5O/J+HZXpmv6C3dHeFXe2Flf0Qq1ORKLdkUejlbW51+40ZA3zF+vYV8hTGUcPX1pthdzabaXZntptpdme2m2lwNtL/iecZJTUT3XmJDAlaEcnjXNYdHIqpFlPuBvDBWqwBQv9jBrD5fBb1gMqhdOSbsbG1gUzlmmTYuswGLLWBrhjeuWVf9cIP6JiW9uSiV8OKIV7MotakKDASxEZSnLd4JlxC1Tei5d5nUc9L7FdhO3xImGnVZEHzUVhJKQQ2jbYDGsHQNpg8HQ1MUCRFPsB7yxG5txKYX0sEcoPCYePWdOr6BVoMgF1kVOS2Qkw1Q5YNzDODOlcW5tWsmPlLxYiluXsymME7RKYbzlaqdihYJIaGayNeH7XNLJvXz4pwx1xIQFxju5xIiHJ6SBmvNCm0BNhdWTuuRIqU00kHLyvTBTXCT+ZYlLZL2XNetW4LLvkFfS2TXMB2OzKoOqkTmEus3lm5D5DhR6z4I7qXs+nxyQz3HD6Lcy+m6LwDXdbsS5EecPSeVGaBuh/bDsvPOljNP+Ceqhk968c3oSd+L5WYciuDntDzq43z2vlPovQ09/etvUu/Y7gC+5O1VslXxcGks5MnU6UNEHhyy6r9rlAYlw2Hp7GakCXReWAHX1vAr2+kkV/C+dUe0W89bTafQen7JUmBeQym9NnV09tIq5LXAvfTmUHUBIP+4M+hifnlHTAb1e73Te78aIdGNCCK50wCaInag88+dScorEFvWnENefI5PR+9D/gPvxocmf+qz3S2Hp/f/18MUPz5XndsAHM/MP6KmxXZe/ihrHE3CC4arpQebfTPNsbOv/AImxHsJfHQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">102b308a3b704710ff3770e0c5e45a5c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>97550153-dd02-4c5a-8185-eff7835ff343</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>ec2b708a3b704710ff3770e0c5e45a40</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <ui_id>1deb08d7-8b76-4d64-90ed-37903f9cd634</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K5WfQ+QEApS3iqrSpG6V2qovWxXd+KNYc+wsdqAM8d93nQ9AG9PWbY97w+d+nXtyj9gR2/iq8e7RXjmnXgxZfHyOiDIBw987YqAUZEGYNVx5ZU3eAhFZg25C4Bo8XEjbGI4gV67SsH06F2MrpXkt+gkV1NjHi5osdt+FFMdSSUEmlyxh43Q6TilN55OkmI6LJOVjEDDGhhoKoTF1OVC7uG2R6Kec/bYKuPO1Mi/9+7bv8jCAtuaBVUIjIl69MFwgHwnaiYiUYDh4W28PSC2A3xl9BFbKeGxHQvKrU19xYJplIVEKXJGJLnh45r1mHSyDZEilYb6p+1S2sooJ14nDhYRG++Up1iXcVWHVrsRDoYdqq5vSfOgUIYcGwydCpHFIQlRh00C930M+rOzmfmB5o0yrSh/UloE+vMCjdkXjA58dEVqU2CgvoapQ0byq7Vq1xciljF80PmKp7QaHhouLgQXiMQoL8Q3i1y38BLUKW7zHNljc0SzAKZa314ntUCZB9hFxW7fU4NxxSVQ3/9IEit3K/XJ5p08oYbWq/BVOXot+j33047Gf3PluJ2RCWTZPRzMuJ6PJFKajgtL5KJU8m1E6ZrOJiO8FwwNy+/2nBqEznvjjPm/zzyVkMktodt4/k+k5/5xxzhtNk/7CNOGL/aZnKKX/TfPXplEu7069360d/g898xwM0s08aM2UQ2qPAXs3/I+EwBaPS7FTaGPrz2GpI7b/BmCypiSRBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">102b308a3b704710ff3770e0c5e45a61</block>
+        <comment/>
+        <connected_to>1deb08d7-8b76-4d64-90ed-37903f9cd634</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Email to check inactive users">682b708a3b704710ff3770e0c5e45a32</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>97550153-dd02-4c5a-8185-eff7835ff343</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>ec2b708a3b704710ff3770e0c5e45a42</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 06:01:56</sys_updated_on>
+        <ui_id>d9ece190-c73c-4cac-a537-5e8306c8558a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=682b708a3b704710ff3770e0c5e45a32^sys_idNOT INa82b708a3b704710ff3770e0c5e45a4c,e42b708a3b704710ff3770e0c5e45a4c"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>682b708a3b704710ff3770e0c5e45a32</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Record}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>a82b708a3b704710ff3770e0c5e45a4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:36</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>07162177-ea67-4f35-b699-fcb9a3cbb12f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>682b708a3b704710ff3770e0c5e45a32</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{a89c24bc-52f4-408d-87fa-7f9885c4f0bf.Record}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:36</sys_created_on>
+        <sys_id>e42b708a3b704710ff3770e0c5e45a4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:36</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c593baa7-20a6-473f-bf59-c1b659de0e16</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_682b708a3b704710ff3770e0c5e45a32"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2d2d33e93b388310ff3770e0c5e45a67</sys_id>
+        <latest_snapshot>682b708a3b704710ff3770e0c5e45a32</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2d2d33e93b388310ff3770e0c5e45a67^sys_idNOT INb02b708a3b704710ff3770e0c5e45aa1"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>2d2d33e93b388310ff3770e0c5e45a67</plan_id>
+        <snapshot>682b708a3b704710ff3770e0c5e45a32</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 05:25:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b02b708a3b704710ff3770e0c5e45aa1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 05:25:37</sys_updated_on>
+        <trigger display_value="">702b708a3b704710ff3770e0c5e45a8d</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2d2d33e93b388310ff3770e0c5e45a67"/>
+</record_update>
